@@ -1,26 +1,26 @@
 class Lumis < Formula
   desc "Syntax highlighter powered by Tree-sitter and Neovim themes"
   homepage "https://lumis.sh"
-  version "0.8.10"
+  version "0.8.12"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/leandrocp/lumis/releases/download/cargo-lumis-cli/v0.8.10/lumis-aarch64-apple-darwin.tar.gz"
-      sha256 "d4ac93c32f41ada3957763eb4f3f29681dd87a71ba7a62a977446a8189924bc6"
+      url "https://github.com/leandrocp/lumis/releases/download/cargo-lumis-cli/v0.8.12/lumis-aarch64-apple-darwin.tar.gz"
+      sha256 "f57e53dd63b2148f941b0b2f915530a87ae45c46a2a169080dca45823826dcd9"
     else
-      url "https://github.com/leandrocp/lumis/releases/download/cargo-lumis-cli/v0.8.10/lumis-x86_64-apple-darwin.tar.gz"
-      sha256 "2bf308734b0d51963566f96661157dc2dae7f34cfe1d85d26f8982836f0974a1"
+      url "https://github.com/leandrocp/lumis/releases/download/cargo-lumis-cli/v0.8.12/lumis-x86_64-apple-darwin.tar.gz"
+      sha256 "22f1aa3d4c590a22c8b7f50ff38cca6642b9a6c065a25c07f0f0ed4469af7d9c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/leandrocp/lumis/releases/download/cargo-lumis-cli/v0.8.10/lumis-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "76718eab208e42e1778b93e06bd8092988fdc60509cb627b20d1311e32bdd2dd"
+      url "https://github.com/leandrocp/lumis/releases/download/cargo-lumis-cli/v0.8.12/lumis-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9651d516a10fbaadc391d4c9c2a0de83e0d5889fc7459ad35f91b15654644f5c"
     else
-      url "https://github.com/leandrocp/lumis/releases/download/cargo-lumis-cli/v0.8.10/lumis-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "61ea3da482fe07fef8013094240e3589f610003aba14d0166c8e59d8465d9384"
+      url "https://github.com/leandrocp/lumis/releases/download/cargo-lumis-cli/v0.8.12/lumis-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bbc6e8da12e4ea384505bca50a1ef5934997c2e6bb4612122a91e29588712901"
     end
   end
 
